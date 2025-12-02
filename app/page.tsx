@@ -173,7 +173,7 @@ export default function PDFGenerator() {
               </div>
 
               <div className="space-y-4">
-                <div>
+                {/* <div>
                   <label className="block text-sm font-medium text-gray-700 mb-2">
                     PDF URL
                   </label>
@@ -193,18 +193,18 @@ export default function PDFGenerator() {
                       Copy
                     </button>
                   </div>
-                </div>
+                </div> */}
 
                 <div className="flex gap-3">
 
-                  <a  href={result.pdfUrl}
+                  {/* <a  href={result.pdfUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex-1 flex items-center justify-center px-4 py-2 bg-indigo-100 hover:bg-indigo-200 text-indigo-700 rounded-lg transition-colors font-medium"
                   >
                     <FileText className="mr-2 h-4 w-4" />
                     View PDF
-                  </a>
+                  </a> */}
                   <button
                     onClick={handleDownload}
                     className="flex-1 flex items-center justify-center px-4 py-2 bg-green-600 hover:bg-green-700 text-white rounded-lg transition-colors font-medium"
